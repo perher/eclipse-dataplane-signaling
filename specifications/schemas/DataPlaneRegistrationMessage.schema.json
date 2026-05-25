@@ -1,5 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://w3id.org/dspace-sig/v1.0/DataPlaneRegistrationMessage.schema.json",
   "type": "object",
   "title": "DataPlaneRegistrationMessage",
   "required": ["dataplaneId", "endpoint", "profiles", "authorization"],
